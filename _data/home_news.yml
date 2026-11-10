@@ -1,5 +1,8 @@
 # News for the homepage (most recent first).
 # Supported link fields: ieee, arxiv, demo, code, related, url (renders as button badges).
+- date: "2026-10"
+  text: "New paper on streaming video understanding: **SPARE**."
+  arxiv: "https://arxiv.org/abs/2610.14671"
 - date: "2026-09"
   text: "**TokenComSR** accepted in IEEE TVT."
   arxiv: "https://arxiv.org/abs/2609.03735"
