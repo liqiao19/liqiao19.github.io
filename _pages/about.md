@@ -1,16 +1,18 @@
 ---
 layout: home
 permalink: /
-title: "Welcome! Li Qiao's Homepage"
+title: "Li Qiao | Academic Homepage"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a Postdoctoral Fellow in the [Department of Electrical and Computer Engineering](https://www.ece.hku.hk/) at The University of Hong Kong, working with [Prof. Kaibin Huang](https://ece.hku.hk/people/huangkb/) (IEEE Fellow, Head of Department).
+I work with [Prof. Kaibin Huang](https://ece.hku.hk/people/huangkb/) (IEEE Fellow, Head of Department) in the [Department of Electrical and Computer Engineering](https://www.ece.hku.hk/) at HKU.
 
-My research explores how artificial intelligence can reshape the way wireless systems communicate, with a focus on **generative semantic communications**, **token communications**, **collaborative edge learning and inference**, and **massive IoT connectivity**. I am broadly interested in building intelligent, efficient, and scalable communication paradigms for the next-generation networks. If any of these topics resonate with you, feel free to reach out.
+My research focuses on **token communications** and **generative semantic communications**. I study how wireless systems can transmit images and video efficiently by sending tokens that capture their meaning. My work also covers collaborative learning and inference at the network edge, and connectivity for large numbers of IoT devices. I welcome research collaborations in these areas.
 
-Before joining HKU, I received my Ph.D. degrees from the Beijing Institute of Technology and the University of Surrey. At BIT, I was advised by [Prof. Jun Zhang](https://sis.bit.edu.cn/szdw/gccrc/zlkxj/33b0eb333872441f9e9bcf47a38a0618.htm) and [Prof. Zhen Gao](https://gaozhen16.github.io/); at Surrey, I worked closely with [Dr. Mahdi Boloursaz Mashhadi](https://www.surrey.ac.uk/people/mahdi-boloursaz-mashhadi), [Prof. Pei Xiao](https://www.surrey.ac.uk/people/pei-xiao), and [Prof. Rahim Tafazolli](https://www.surrey.ac.uk/people/rahim-tafazolli). I also visited Imperial College London, working with [Prof. Deniz Gündüz](https://www.imperial.ac.uk/people/d.gunduz).
-
+<details class="background">
+<summary>Education and research visits</summary>
+<p>Before joining HKU, I received my Ph.D. degrees from the Beijing Institute of Technology and the University of Surrey. At BIT, I was advised by <a href="https://sis.bit.edu.cn/szdw/gccrc/zlkxj/33b0eb333872441f9e9bcf47a38a0618.htm">Prof. Jun Zhang</a> and <a href="https://gaozhen16.github.io/">Prof. Zhen Gao</a>. At Surrey, I worked closely with <a href="https://www.surrey.ac.uk/people/mahdi-boloursaz-mashhadi">Dr. Mahdi Boloursaz Mashhadi</a>, <a href="https://www.surrey.ac.uk/people/pei-xiao">Prof. Pei Xiao</a>, and <a href="https://www.surrey.ac.uk/people/rahim-tafazolli">Prof. Rahim Tafazolli</a>. I also visited Imperial College London, working with <a href="https://www.imperial.ac.uk/people/d.gunduz">Prof. Deniz Gündüz</a>.</p>
+</details>

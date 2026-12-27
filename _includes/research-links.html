@@ -1,0 +1,9 @@
+{% assign resource = include.item %}
+{% if resource.ieee %}<a href="{{ resource.ieee }}">IEEE</a>{% endif %}
+{% if resource.journal %}<a href="{{ resource.journal }}">Journal</a>{% endif %}
+{% if resource.arxiv %}<a href="{{ resource.arxiv }}">arXiv</a>{% endif %}
+{% if resource.code %}<a href="{{ resource.code }}">Code</a>{% endif %}
+{% if resource.reading %}<a href="{{ resource.reading }}">Reading list</a>{% endif %}
+{% if resource.demo %}<a href="{{ resource.demo }}">Demo</a>{% endif %}
+{% if resource.related %}<a href="{{ resource.related }}">Related</a>{% endif %}
+{% if resource.url %}<a href="{{ resource.url }}">Link</a>{% endif %}

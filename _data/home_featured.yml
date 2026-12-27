@@ -1,21 +1,40 @@
 # Featured publications on the homepage. Order = display order.
-# image: thumbnail path relative to site root (place images in /images/).
-# excerpt: a short one-liner shown below the title.
+# Each entry uses the title and permalink of its matching publication.
 - slug: "2026-09-09-from-semantic-to-token-communication"
+  id: "survey"
   images:
     - "/images/featured-tokencom-survey.png"
-  excerpt: "A comprehensive survey tracing the evolution from large-model-driven semantic communication to token communication for unified, scalable, and AI-native 6G connectivity."
-- slug: "2026-06-11-lgvsc-large-model-driven-generative-video-semantic-communication-framework"
-  images:
-    - "/images/TVT_LGVSC.png"
-  excerpt: "A large-model-driven generative video semantic communication framework for efficient video semantic transmission under extremely low bandwidth."
+  venue: "Survey · arXiv · 2026"
+  excerpt: "How do multimodal models turn text, images, and signals into tokens for wireless transmission? This survey compares system designs and open questions for 6G."
+  arxiv: "https://arxiv.org/abs/2609.10714"
+  reading: "https://github.com/DrMahdiBoloursazMashhadi/TokenCom"
+
 - slug: "2025-02-17-token-communications-large-model-framework"
+  id: "tokencom"
   images:
     - "/images/featured-tokencom.png"
     - "/images/featured-tokencom-results.png"
-  excerpt: "An ESI highly cited, large multimodal model-driven semantic communication framework that unifies cross-modal transmission through token-level representations; ranked as the 2nd most popular article in IEEE Wireless Communications."
+  venue: "IEEE Wireless Communications · 2025"
+  badge: "ESI Highly Cited · #2 Most Popular in IEEE WCM"
+  excerpt: "TokenCom uses a common set of discrete tokens to communicate across modalities while preserving context."
+  ieee: "https://ieeexplore.ieee.org/document/11175596"
+  arxiv: "https://arxiv.org/abs/2502.12096"
+  code: "https://github.com/liqiao19/TokenCom_Code"
+
+- slug: "2026-06-11-lgvsc-large-model-driven-generative-video-semantic-communication-framework"
+  id: "lgvsc"
+  images:
+    - "/images/TVT_LGVSC.png"
+  venue: "IEEE TVT · Accepted · 2026"
+  excerpt: "LGVSC uses large generative models to reconstruct video when very little bandwidth is available."
+  arxiv: "https://arxiv.org/abs/2606.12899"
+
 - slug: "2024-11-01-massive-digital-over-the-air-computation"
+  id: "md-aircomp"
   images:
     - "/images/featured-mdaircomp-scenario.png"
     - "/images/featured-mdaircomp-method.png"
-  excerpt: "A digital over-the-air computation scheme for communication-efficient federated edge learning over massive MIMO."
+  venue: "IEEE JSAC · 2024"
+  excerpt: "MD-AirComp aggregates updates from many devices over the air to reduce the communication cost of federated learning."
+  ieee: "https://ieeexplore.ieee.org/document/10648926"
+  code: "https://github.com/liqiao19/MD-AirComp"

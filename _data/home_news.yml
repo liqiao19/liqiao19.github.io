@@ -1,7 +1,7 @@
 # News for the homepage (most recent first).
-# Supported link fields: ieee, arxiv, demo, code, related, url (renders as button badges).
+# Supported link fields: ieee, arxiv, journal, demo, code, related, url (renders as button badges).
 - date: "2026-11"
-  text: "Three papers accepted: [**ToDMA**](https://arxiv.org/abs/2505.10946) in IEEE TWC; [**R2WM**](https://doi.org/10.1109/TVT.2026.3757013) in IEEE TVT—congratulations to Yunxiao; and **Data-Driven LVQ** in IEEE WCL—congratulations to Fan."
+  text: "IEEE TWC accepted [**ToDMA**](https://arxiv.org/abs/2505.10946), IEEE TVT accepted [**R2WM**](https://doi.org/10.1109/TVT.2026.3757013), and IEEE WCL accepted **Data-Driven LVQ**. Congratulations to Yunxiao (R2WM) and Fan (LVQ)!"
 - date: "2026-10"
   text: "New paper on streaming video understanding: **SPARE**."
   arxiv: "https://arxiv.org/abs/2610.14671"
@@ -29,7 +29,7 @@
   arxiv: "https://arxiv.org/html/2511.22859v1"
 - date: "2026-03"
   text: "**MD-AirComp+** published in Chinese Journal of Electronics — adaptive quantization for blind massive digital over-the-air computation."
-  ieee: "https://cje.ejournal.org.cn/article/doi/10.23919/cje.2025.00.447"
+  journal: "https://cje.ejournal.org.cn/article/doi/10.23919/cje.2025.00.447"
   arxiv: "https://arxiv.org/abs/2602.18332"
   related: "https://ieeexplore.ieee.org/document/10648926"
 - date: "2026-01"
@@ -41,7 +41,7 @@
   text: "**Token Communications (TokenCom)** is an ESI highly cited paper and ranked as the 2nd most popular article in IEEE Wireless Communications."
   ieee: "https://ieeexplore.ieee.org/document/11175596"
   arxiv: "https://arxiv.org/abs/2502.12096"
-  code: "https://github.com/liqiao19"
+  code: "https://github.com/liqiao19/TokenCom_Code"
 - date: "2025-09"
   text: "Joined The University of Hong Kong as a Postdoctoral Research Fellow in the EEE Department."
 - date: "2025-05"

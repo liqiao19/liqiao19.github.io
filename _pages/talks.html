@@ -1,15 +1,32 @@
 ---
 layout: archive
-title: "Talks and presentations"
+title: "Talks & Lectures"
 permalink: /talks/
 author_profile: true
 ---
 
+{% include base_path %}
 
-{% if site.talks.size == 0 %}
-<p class="notice--info" style="padding: 1em; border-left: 4px solid #0066cc; background: #f0f8ff;">Coming soon.</p>
-{% else %}
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
-{% endif %}
+<div class="subpage-wrap">
+  {% if site.talks.size == 0 %}
+    <p class="subpage-lead">Coming soon.</p>
+  {% else %}
+  <div class="modern-card-list">
+    {% for post in site.talks reversed %}
+    <article class="modern-card">
+      <div class="modern-card-top">
+        <span class="badge-neutral">{{ post.type | default: "Talk" }}</span>
+        <span class="timeline-date">{{ post.date | date: "%b %Y" }}</span>
+      </div>
+      <h2 class="modern-card-title"><a href="{{ post.url | prepend: base_path }}">{{ post.title | escape }}</a></h2>
+      <p class="modern-card-meta">
+        <strong>{{ post.venue }}</strong>{% if post.location %} · {{ post.location }}{% endif %}
+      </p>
+      {% if post.excerpt %}
+      <p class="modern-card-desc">{{ post.excerpt | strip_html }}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>

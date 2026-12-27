@@ -4,114 +4,75 @@ layout: default
 
 {% include base_path %}
 
-<style>
-  .home-page .page__content { max-width: 42em; }
-  .home-page .home-hero { margin-bottom: 1.5em; }
-  .home-page .home-hero .home-name { font-size: 1.5rem; font-weight: 700; margin: 0 0 0.25em; letter-spacing: -0.02em; }
-  .home-page .home-hero .home-affiliation { color: var(--global-text-color-light, #666); font-size: 0.95rem; margin: 0 0 1em; }
-  .home-page .home-intro { font-size: 0.95rem; line-height: 1.65; color: var(--global-text-color, #333); margin-bottom: 2em; }
-  .home-page .archive__subtitle { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 1.75em; margin-bottom: 0.6em; padding-bottom: 0.35em; border-bottom: 1px solid var(--global-border-color); }
-  .home-page .news-list { list-style: none; padding-left: 0; margin: 0 0 1.5em; }
-  .home-page .news-list li { font-size: 0.9rem; line-height: 1.6; margin-bottom: 0.4em; padding-left: 0; }
-  .home-page .news-list strong { font-weight: 600; }
-  .home-page .news-list .news-date { margin-right: 0.35em; }
-  .home-page .news-list .news-links { margin-left: 0.3em; }
-  .home-page .news-list .news-links a { display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 0.15em 0.5em; margin-left: 0.3em; border-radius: 3px; text-decoration: none; color: #fff; vertical-align: middle; letter-spacing: 0.02em; transition: opacity 0.15s; }
-  .home-page .news-list .news-links a:hover { opacity: 0.8; }
-  .home-page .news-list .news-links a.btn-ieee { background: #0076df; }
-  .home-page .news-list .news-links a.btn-arxiv { background: #b31b1b; }
-  .home-page .news-list .news-links a.btn-demo { background: #2ea44f; }
-  .home-page .news-list .news-links a.btn-code { background: #6f42c1; }
-  .home-page .news-list .news-links a.btn-related { background: #e36209; }
-  .home-page .news-list .news-links a.btn-link { background: #6c757d; }
-  .home-page .featured-list { list-style: none; padding-left: 0; margin: 0; }
-  .home-page .featured-card { display: flex; gap: 1em; margin-bottom: 1.25em; align-items: flex-start; }
-  .home-page .featured-card .featured-images { display: flex; flex-direction: column; gap: 0.4em; flex-shrink: 0; }
-  .home-page .featured-card .featured-images img { width: 160px; height: auto; border-radius: 4px; border: 1px solid var(--global-border-color, #e0e0e0); object-fit: cover; display: block; }
-  .home-page .featured-card .featured-body { flex: 1; }
-  .home-page .featured-card .featured-title { font-size: 0.9rem; font-weight: 600; line-height: 1.4; margin: 0 0 0.2em; }
-  .home-page .featured-card .featured-title a { text-decoration: none; }
-  .home-page .featured-card .featured-title a:hover { text-decoration: underline; }
-  .home-page .featured-card .featured-venue { font-size: 0.8rem; color: var(--global-text-color-light, #666); margin: 0 0 0.3em; }
-  .home-page .featured-card .featured-excerpt { font-size: 0.82rem; line-height: 1.55; color: var(--global-text-color, #444); margin: 0; }
-  .home-page .featured-card .featured-links { margin-top: 0.35em; }
-  .home-page .featured-card .featured-links a { display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 0.15em 0.5em; margin-right: 0.3em; border-radius: 3px; text-decoration: none; color: #fff; letter-spacing: 0.02em; transition: opacity 0.15s; background: #6c757d; }
-  .home-page .featured-card .featured-links a:hover { opacity: 0.8; }
-
-  /* Visitor map widget (MapMyVisitors) */
-  .home-page .mapmyvisitors-widget { margin: 2.5em 0 1.5em; display: flex; justify-content: center; }
-  .home-page #mapmyvisitors-widget { margin: 0; }
-</style>
-
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page home-page" itemscope itemtype="http://schema.org/Person">
-    <div class="page__inner-wrap">
-      <section class="page__content" itemprop="text">
-        <header class="home-hero">
-          <h1 class="home-name">{{ site.author.name }}</h1>
-          <p class="home-affiliation">{{ site.author.employer }}</p>
-        </header>
+  <article class="page home-page" itemscope itemtype="https://schema.org/Person">
+    <header>
+      <h1 itemprop="name">{{ site.author.name }}</h1>
+      <p class="home-affiliation">Postdoctoral Fellow · <span>{{ site.author.employer }}</span></p>
+    </header>
+    <div class="home-intro">{{ content }}</div>
 
-        <div class="home-intro">{{ content }}</div>
+    <section aria-label="Research directions" class="directions">
+      {% for area in site.data.home_pillars %}
+      <div>
+        <h2>{{ area.title }}</h2>
+        <p>{{ area.summary }}</p>
+        <div class="area-links">
+          {% for link in area.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </section>
 
-        <h2 class="archive__subtitle">News</h2>
-        <ul class="news-list">
-          {% for item in site.data.home_news %}
-          <li>
-            <strong class="news-date">{{ item.date }}</strong>
-            {{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}
-            <span class="news-links">
-              {% if item.ieee %}<a class="btn-ieee" href="{{ item.ieee }}" target="_blank" rel="noopener">IEEE</a>{% endif %}
-              {% if item.arxiv %}<a class="btn-arxiv" href="{{ item.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
-              {% if item.demo %}<a class="btn-demo" href="{{ item.demo }}" target="_blank" rel="noopener">Demo</a>{% endif %}
-              {% if item.code %}<a class="btn-code" href="{{ item.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
-              {% if item.related %}<a class="btn-related" href="{{ item.related }}" target="_blank" rel="noopener">Related</a>{% endif %}
-              {% if item.url %}<a class="btn-link" href="{{ item.url }}" target="_blank" rel="noopener">Link</a>{% endif %}
-            </span>
-          </li>
-          {% endfor %}
-        </ul>
-
-        <h2 class="archive__subtitle">Featured Articles</h2>
-        <ul class="featured-list">
-          {% for entry in site.data.home_featured %}
-            {% for post in site.publications %}
-              {% if post.url contains entry.slug %}
-          <li>
-            <div class="featured-card">
-              {% if entry.images or entry.image %}
-              <div class="featured-images">
-                {% if entry.images %}
-                  {% for img in entry.images %}<img src="{{ img | prepend: base_path }}" alt="{{ post.title }}">{% endfor %}
-                {% elsif entry.image %}
-                  <img src="{{ entry.image | prepend: base_path }}" alt="{{ post.title }}">
-                {% endif %}
-              </div>
-              {% endif %}
-              <div class="featured-body">
-                <p class="featured-title"><a href="{{ post.url | prepend: base_path }}">{{ post.title }}</a></p>
-                <p class="featured-venue"><em>{{ post.venue }}</em>, {{ post.date | date: "%Y" }}.</p>
-                {% if entry.excerpt %}<p class="featured-excerpt">{{ entry.excerpt }}</p>{% endif %}
-                <div class="featured-links">
-                  {% if post.paperurl %}<a href="{{ post.paperurl }}">PDF</a>{% endif %}
-                </div>
-              </div>
+    <section>
+      <h2 class="section-title">News</h2>
+      {% assign recent = 5 %}
+      <ul class="timeline-list">
+        {% for item in site.data.home_news %}
+          {% if forloop.index0 == recent %}
+      </ul>
+      <details>
+        <summary>Earlier news ({{ site.data.home_news.size | minus: recent }})</summary>
+        <ul class="timeline-list">
+          {% endif %}
+          <li class="timeline-item">
+            <time class="timeline-date" datetime="{{ item.date }}">{{ item.date }}</time>
+            <div>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+              <span class="resource-links">{% include research-links.html item=item %}</span>
             </div>
           </li>
-              {% endif %}
-            {% endfor %}
-          {% endfor %}
-        </ul>
+        {% endfor %}
+      </ul>
+      {% if site.data.home_news.size > recent %}</details>{% endif %}
+    </section>
 
-        {% comment %}
-        <h2 class="archive__subtitle">Visitors</h2>
-        <div class="mapmyvisitors-widget">
-          <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=n6_VS48zC5grhWgVMqU4b1Uwrz-F7aRFEP6vHKiL9PM&cl=ffffff&w=200"></script>
+    <section>
+      <h2 class="section-title">Featured Articles <a href="{{ base_path }}/publications/">All publications →</a></h2>
+      {% for entry in site.data.home_featured %}
+        {% for post in site.publications %}
+          {% if post.url contains entry.slug %}
+      <article class="featured-paper" id="{{ entry.id }}">
+        <div class="paper-figures">
+          {% for img in entry.images %}
+          <a href="{{ img | prepend: base_path }}">
+            <img src="{{ img | prepend: base_path }}" loading="lazy" alt="{{ post.title | escape }}, figure {{ forloop.index }}">
+          </a>
+          {% endfor %}
         </div>
-        {% endcomment %}
-      </section>
-    </div>
+        <div>
+          <span class="paper-venue">{{ entry.venue }}</span>
+          <h3><a href="{{ post.url | prepend: base_path }}">{{ post.title | escape }}</a></h3>
+          {% if entry.badge %}<span class="publication-highlight">{{ entry.badge }}</span>{% endif %}
+          <p>{{ entry.excerpt }}</p>
+          <div class="resource-links">{% include research-links.html item=entry %}</div>
+        </div>
+      </article>
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    </section>
   </article>
 </div>
