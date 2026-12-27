@@ -13,8 +13,9 @@
   id: "todma"
   images:
     - "/images/featured-todma.png"
-  venue: "IEEE TWC · Accepted · 2026"
+  venue: "IEEE TWC · Early Access · 2026"
   excerpt: "ToDMA lets many devices share the same uplink. The receiver uses channel estimates to separate token sequences and a pretrained model to recover tokens lost in collisions."
+  ieee: "https://ieeexplore.ieee.org/document/11828857"
   arxiv: "https://arxiv.org/abs/2505.10946"
 
 - slug: "2025-02-17-token-communications-large-model-framework"

@@ -4,7 +4,7 @@
     - label: "TokenCom"
       url: "#tokencom"
     - label: "ToDMA"
-      url: "https://arxiv.org/abs/2505.10946"
+      url: "https://ieeexplore.ieee.org/document/11828857"
 - title: "Wireless edge intelligence"
   summary: "How can devices combine their observations and learn together over the air?"
   links:
