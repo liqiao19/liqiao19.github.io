@@ -3,15 +3,24 @@ layout: archive
 title: "Talks & Lectures"
 permalink: /talks/
 author_profile: true
+upcoming:
+  - venue: "Hong Kong Metropolitan University"
+    type: "Invited Talk"
 ---
 
 {% include base_path %}
 
 <div class="subpage-wrap">
-  {% if site.talks.size == 0 %}
-    <p class="subpage-lead">Coming soon.</p>
-  {% else %}
   <div class="modern-card-list">
+    {% for talk in page.upcoming %}
+    <article class="modern-card">
+      <div class="modern-card-top">
+        <span class="badge-neutral">{{ talk.type }}</span>
+        <span class="timeline-date">Upcoming</span>
+      </div>
+      <h2 class="modern-card-title">{% if talk.url %}<a href="{{ talk.url | escape }}">{{ talk.venue }}</a>{% else %}{{ talk.venue }}{% endif %}</h2>
+    </article>
+    {% endfor %}
     {% for post in site.talks reversed %}
     <article class="modern-card">
       <div class="modern-card-top">
@@ -28,5 +37,4 @@ author_profile: true
     </article>
     {% endfor %}
   </div>
-  {% endif %}
 </div>

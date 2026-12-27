@@ -9,6 +9,14 @@
   arxiv: "https://arxiv.org/abs/2609.10714"
   reading: "https://github.com/DrMahdiBoloursazMashhadi/TokenCom"
 
+- slug: "2025-05-16-todma-large-model-driven-massive-token-communications-semantic-multiple-access"
+  id: "todma"
+  images:
+    - "/images/featured-todma.png"
+  venue: "IEEE TWC · Accepted · 2026"
+  excerpt: "ToDMA lets many devices share the same uplink. The receiver uses channel estimates to separate token sequences and a pretrained model to recover tokens lost in collisions."
+  arxiv: "https://arxiv.org/abs/2505.10946"
+
 - slug: "2025-02-17-token-communications-large-model-framework"
   id: "tokencom"
   images:

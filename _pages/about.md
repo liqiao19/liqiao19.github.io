@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I work with [Prof. Kaibin Huang](https://ece.hku.hk/people/huangkb/) (IEEE Fellow, Head of Department) in the [Department of Electrical and Computer Engineering](https://www.ece.hku.hk/) at HKU.
+I work with [Prof. Kaibin Huang](https://ece.hku.hk/people/huangkb/) and [Prof. Yuanwei Liu](https://web.ece.hku.hk/~yuanwei/) in the [Department of Electrical and Computer Engineering](https://www.ece.hku.hk/) at HKU.
 
 My research focuses on **token communications** and **generative semantic communications**. I study how wireless systems can transmit images and video efficiently by sending tokens that capture their meaning. My work also covers collaborative learning and inference at the network edge, and connectivity for large numbers of IoT devices. I welcome research collaborations in these areas.
 

@@ -3,17 +3,23 @@
   items:
     - role: "Youth Editorial Board Member"
       description: "Journal of Communications and Information Networks (JCIN)"
+      anchor: "jcin"
+      award: "Best Young Editor Award · December 2026"
+      certificate: "/images/jcin-best-young-editor-2026.png"
     - role: "Guest Editor"
       description: "Chinese Journal of Electronics, Special Issue on 6G Intelligent Communication Networks, 2026"
 
 - section: "Conference Organization"
   items:
+    - role: "On-site Workshop Chair and Technical Program Co-Chair"
+      description: "6G Robot Workshop (WS30), IEEE GLOBECOM 2026, Macau, 11 December 2026"
+      anchor: "gc26"
     - role: "Workshop Co-Chair"
       description: "6G Satellite Communication and Networking, IEEE ICCC 2025 and IEEE VTC-Spring 2026"
     - role: "Workshop Co-Chair"
       description: "6G Massive & Immersive Communications and Metaverse, IEEE WCNC 2024, IWCMC 2024, ICCC 2024, GLOBECOM 2024, and IWCMC 2025"
     - role: "TPC Co-Chair"
-      description: "6G Robot Workshop at IEEE GLOBECOM 2026 and IEEE VTC-Fall 2026; IEEE ICCC 2023 OTFS Workshop"
+      description: "6G Robot Workshop at IEEE VTC-Fall 2026 and OTFS Workshop at IEEE ICCC 2023"
 
 - section: "Peer Review"
   items:

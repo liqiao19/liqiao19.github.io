@@ -227,6 +227,13 @@ html[data-theme="dark"] {
 /* Service, talks and patents */
 .modern-card-list { display: grid; gap: .85em; margin-top: 1em; }
 .modern-card { background: var(--tint); border-radius: .45em; padding: 1em 1.15em; }
+.modern-card[id] { scroll-margin-top: 95px; }
+.modern-card:target { box-shadow: inset 3px 0 var(--accent); }
+.with-certificate { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; }
+.with-certificate > div { flex: 1 1 18em; }
+.with-certificate .publication-highlight { margin-top: .75em; }
+.service-certificate { width: 15em; max-width: 100%; font-size: .88em; text-align: center; }
+.service-certificate img { display: block; width: 100%; margin-bottom: .35em; }
 .modern-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4em; }
 .modern-card-title { font-size: 1.08em; line-height: 1.4; margin: .4em 0; }
 .modern-card-desc, .modern-card-meta { margin: .3em 0 0; }
