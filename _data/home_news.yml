@@ -1,6 +1,8 @@
 # News for the homepage (most recent first).
 # Supported link fields: ieee, arxiv, journal, demo, code, related, url (renders as button badges).
 - date: "2026-12"
+  text: "**TokenCom workshops** are accepting papers. Submit to [**IEEE VTC2027-Spring (W12)**](https://events.vtsociety.org/vtc2027-spring/current-workshops/w12/) by 8 January 2027 or [**IEEE ICC 2027 (WS-18)**](https://icc2027.ieee-icc.org/events/ws-18-token-communications-ai-native-6g-networks) by 17 January 2027."
+- date: "2026-12"
   text: "I received the [**JCIN Best Young Editor Award**](/academic-services/#jcin) and co-chaired the [**6G Robot Workshop**](/academic-services/#gc26) at IEEE GLOBECOM 2026 in Macau."
 - date: "2026-11"
   text: "IEEE TWC accepted [**ToDMA**](https://ieeexplore.ieee.org/document/11828857), IEEE TVT accepted [**R2WM**](https://doi.org/10.1109/TVT.2026.3757013), and IEEE WCL accepted **Data-Driven LVQ**. Congratulations to Yunxiao (R2WM) and Fan (LVQ)!"

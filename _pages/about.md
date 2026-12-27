@@ -10,7 +10,9 @@ redirect_from:
 
 I work with [Prof. Kaibin Huang](https://ece.hku.hk/people/huangkb/) and [Prof. Yuanwei Liu](https://web.ece.hku.hk/~yuanwei/) in the [Department of Electrical and Computer Engineering](https://www.ece.hku.hk/) at HKU.
 
-My research focuses on **token communications** and **generative semantic communications**. I study how wireless systems can transmit images and video efficiently by sending tokens that capture their meaning. My work also covers collaborative learning and inference at the network edge, and connectivity for large numbers of IoT devices. I welcome research collaborations in these areas.
+My research focuses on **token communications** and **generative semantic communications**. I study how wireless systems can transmit images and video efficiently by sending tokens that capture their meaning.
+
+I am also interested in emerging applications of these techniques in satellite-to-ground communications, underwater acoustic communications, and other settings with limited bandwidth or intermittent connectivity. My work also covers collaborative learning and inference at the network edge, and connectivity for large numbers of IoT devices. I welcome research collaborations in these areas.
 
 <details class="background">
 <summary>Education and research visits</summary>
